@@ -4,8 +4,10 @@ Passo a Passo:
 -CMD:
 	npm start
 
-net start MongoDB
-sc query MongoDB
+Passo a Passo 2: 
+- Entra no projeto
+- net start MongoDB
+- sc query MongoDB
 
 Eu tava assistindo fruta com sabor novela
 Só que aí eu perdi aura e desliguei a minha tela

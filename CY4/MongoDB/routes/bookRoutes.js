@@ -20,6 +20,7 @@ router.post(
   // Executa a função responsável por criar e salvar o livro
   bookController.createBook
 );
+module.exports = { createBook };
 
 // Exporta o roteador para ser utilizado em outros arquivos
 module.exports = router;

@@ -106,4 +106,3 @@ const validateTitle = (req, res, next) => {
   // SEM ESSA LINHA, a requisição fica parada aqui.
   next();
 };
-
