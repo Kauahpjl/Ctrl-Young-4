@@ -11,6 +11,15 @@ Passo a Passo 2:
 
 CY4 pt2
 
+
+pt 3 pokedex
+- cd server
+- npm start
+
+credenciais ===============
+ctrlplaycnacapaoredondo_db_user
+XzRb818T62mCnKRZ
+
 Passo a passinho:
 
 - cd C:\Users\CTRL-PLAY\Desktop\Kaua-Aurudo-SixSeven-da-Silva-CY4\CY4pt2\JWT
